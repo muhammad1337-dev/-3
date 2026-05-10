@@ -1,0 +1,23 @@
+body{
+    background-color: aquamarine; 
+}
+.main{
+    text-align: center;
+}
+.gallery{
+    display: flex;
+    align-items: center;
+    justify-content: baseline;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+img{
+    object-fit: contain;
+    border-radius: 10px;
+    box-shadow: 0px -10px 100px;
+    transition: transform 0.3s;
+}
+.gallery img:hover{
+    transform: scale(1.75);
+}
